@@ -46,4 +46,4 @@ Most common tags here: `neutral` (405) · `crypto` (207) · `memecoin` (51) · `
 
 ## Using the memes
 
-Post them, reply with them, remix them. If you can, link back to https://bobomemes.com. Bobo the Bear is a community meme; the $BOBO coin IP is held by Rekt_Tekashi (the full lore is in the hub repo and on bobomemes.com/about.html). Nothing here is financial advice.
+Post them, reply with them, remix them. If you can, link back to https://bobomemes.com. Bobo the Bear is a community meme; the $BOBO coin IP is held by Rekt_Tekashi (the full lore is in the hub repo and on bobomemes.com/about.html).
